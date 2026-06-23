@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 9 | GSI UPLA</title>
+    <link rel="icon" type="image/x-icon" href="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=64">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #9d4edd; --primary-soft: #e0aaff; --bg-light: #f3f4f6; --white: #ffffff; --text-dark: #1e1b4b; --text-dim: #64748b; --accent: #5a189a; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-light); color: var(--text-dark); padding: 40px 20px; margin: 0; line-height: 1.6; }
+        .container-btn { max-width: 900px; margin: 0 auto 20px auto; }
+        .back-button { display: inline-flex; align-items: center; gap: 10px; background: var(--white); border: 2px solid var(--primary-soft); color: var(--primary); padding: 10px 22px; border-radius: 12px; font-weight: 700; text-decoration: none; transition: 0.3s; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); }
+        .back-button:hover { background: var(--primary); color: var(--white); transform: translateX(-5px); }
+        .content { background: var(--white); padding: 50px; border-radius: 30px; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07); border-top: 8px solid var(--primary); max-width: 900px; margin: 0 auto; }
+        h1 { font-weight: 800; font-size: 2.4rem; margin-bottom: 5px; }
+        .subtitle { color: var(--primary); font-weight: 600; margin-bottom: 30px; display: block; text-transform: uppercase; letter-spacing: 1px; }
+        .syllabus-section { margin-bottom: 40px; padding: 20px; border-radius: 15px; background: #fdfcff; border-left: 4px solid var(--primary-soft); }
+        h2 { color: var(--accent); font-size: 1.5rem; border-bottom: 2px solid var(--bg-light); padding-bottom: 10px; margin-bottom: 20px; }
+        .img-container { background: #eee; border-radius: 20px; overflow: hidden; margin: 20px 0; border: 2px solid var(--primary-soft); }
+        .main-image { width: 100%; height: 300px; object-fit: cover; display: block; }
+        
+        /* Lista de Objetivos de Gobierno */
+        .gov-list { list-style: none; padding: 0; margin-top: 15px; }
+        .gov-item { background: #fff; border: 1px solid #e2e8f0; margin-bottom: 10px; padding: 15px 20px; border-radius: 10px; display: flex; align-items: center; gap: 15px; }
+        .gov-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
+        
+        .summary-box { background: #fdfcff; padding: 25px; border-radius: 20px; margin-top: 30px; border: 1px dashed var(--primary-soft); }
+    </style>
+</head>
+<body>
+    <div class="container-btn"><a href="unidad3.html" class="back-button">← Volver a la unidad III</a></div>
+    <div class="content">
+        <h1>Gobierno de TI</h1>
+        <span class="subtitle">Semana 09: Inicio de la Unidad III - Infraestructura de TI</span>
+        <p>Iniciamos la tercera unidad centrándonos en la Gobernanza Tecnológica, diferenciando claramente el "Gobernar" del "Gestionar" los recursos de sistemas.</p>
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" class="main-image" alt="Gobernanza Tecnológica y Estrategia de TI">
+        </div>
+        <section class="syllabus-section">
+            <h2>1. Alineamiento Estratégico de TI</h2>
+            <p>El Gobierno de TI provee el marco conceptual estructurado para asegurar que las inversiones informáticas generen valor real tangible y mitiguen adecuadamente los riesgos tecnológicos.</p>
+        </section>
+        <section class="syllabus-section">
+            <h2>2. Pilares de la Gestión de Procesos de TI</h2>
+            <p>Un buen gobierno corporativo tecnológico persigue de manera constante los siguientes objetivos fundamentales:</p>
+            <ul class="gov-list">
+                <li class="gov-item"><div class="gov-dot"></div><div><strong>Alineación del negocio:</strong> Sincronizar las TI directamente con la estrategia comercial core.</div></li>
+                <li class="gov-item"><div class="gov-dot"></div><div><strong>Entrega de Valor:</strong> Ejecutar proyectos a tiempo y bajo el presupuesto planteado, entregando los beneficios prometidos.</div></li>
+                <li class="gov-item"><div class="gov-dot"></div><div><strong>Administración de Riesgos:</strong> Preservar la continuidad del negocio ante desastres informáticos.</div></li>
+            </ul>
+        </section>
+        <div class="summary-box">
+            <p style="margin: 0; font-size: 0.95rem; font-weight: 700; color: var(--text-dark);">📌 Resumen de la Sesión:</p>
+            <p style="margin: 10px 0 0 0; font-size: 0.9rem; color: var(--text-dim); text-align: justify;">
+                Aprendimos que gobernar las TI implica evaluar, dirigir y monitorear el uso de la tecnología corporativa. Como líderes del departamento de sistemas de información, debemos implementar marcos metodológicos de gobernanza para evitar pérdidas financieras en implementaciones informáticas deficientes.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

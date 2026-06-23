@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 14 | GSI UPLA</title>
+    <link rel="icon" type="image/x-icon" href="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=64">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #9d4edd; --primary-soft: #e0aaff; --bg-light: #f3f4f6; --white: #ffffff; --text-dark: #1e1b4b; --text-dim: #64748b; --accent: #5a189a; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-light); color: var(--text-dark); padding: 40px 20px; margin: 0; line-height: 1.6; }
+        .container-btn { max-width: 900px; margin: 0 auto 20px auto; }
+        .back-button { display: inline-flex; align-items: center; gap: 10px; background: var(--white); border: 2px solid var(--primary-soft); color: var(--primary); padding: 10px 22px; border-radius: 12px; font-weight: 700; text-decoration: none; transition: 0.3s; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); }
+        .back-button:hover { background: var(--primary); color: var(--white); transform: translateX(-5px); }
+        .content { background: var(--white); padding: 50px; border-radius: 30px; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07); border-top: 8px solid var(--primary); max-width: 900px; margin: 0 auto; }
+        h1 { font-weight: 800; font-size: 2.4rem; margin-bottom: 5px; }
+        .subtitle { color: var(--primary); font-weight: 600; margin-bottom: 30px; display: block; text-transform: uppercase; letter-spacing: 1px; }
+        .syllabus-section { margin-bottom: 40px; padding: 20px; border-radius: 15px; background: #fdfcff; border-left: 4px solid var(--primary-soft); }
+        h2 { color: var(--accent); font-size: 1.5rem; border-bottom: 2px solid var(--bg-light); padding-bottom: 10px; margin-bottom: 20px; }
+        .img-container { background: #eee; border-radius: 20px; overflow: hidden; margin: 20px 0; border: 2px solid var(--primary-soft); }
+        .main-image { width: 100%; height: 300px; object-fit: cover; display: block; }
+        
+        .strategy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px; }
+        .strategy-card { background: var(--bg-light); padding: 15px; border-radius: 10px; border-top: 3px solid var(--accent); text-align: center; }
+        
+        .summary-box { background: #fdfcff; padding: 25px; border-radius: 20px; margin-top: 30px; border: 1px dashed var(--primary-soft); }
+    </style>
+</head>
+<body>
+    <div class="container-btn"><a href="unidad4.html" class="back-button">← Volver a la unidad VI</a></div>
+    <div class="content">
+        <h1>Implementación de Sistemas</h1>
+        <span class="subtitle">Semana 14: Estrategias de Despliegue Corporativo</span>
+        <p>Apagar el sistema viejo y encender el nuevo de golpe es un riesgo crítico. Analizamos las estrategias metodológicas de puesta en marcha.</p>
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=800&q=80" class="main-image" alt="Implementación y Migración de Sistemas">
+        </div>
+        <section class="syllabus-section">
+            <h2>1. El Desafío del Cambio de Sistema</h2>
+            <p>La puesta en marcha involucra no solo la instalación técnica del software, sino la migración compleja de bases de datos históricas y la capacitación integral de los usuarios finales.</p>
+        </section>
+        <section class="syllabus-section">
+            <h2>2. Estrategias de Conversión</h2>
+            <p>Estudiamos los modelos recomendados para realizar el despliegue técnico mitigando riesgos:</p>
+            <div class="strategy-grid">
+                <div class="strategy-card">
+                    <strong><h5>Estrategia en Paralelo</h5></strong>
+                    <p style="font-size:0.8rem; margin:0; color:var(--text-dim);">Ambos sistemas operan juntos un tiempo para validar la data.</p>
+                </div>
+                <div class="strategy-card">
+                    <strong><h5>Estrategia Piloto</h5></strong>
+                    <p style="font-size:0.8rem; margin:0; color:var(--text-dim);">Se despliega el software únicamente en un área controlada antes de expandirlo.</p>
+                </div>
+            </div>
+        </section>
+        <div class="summary-box">
+            <p style="margin: 0; font-size: 0.95rem; font-weight: 700; color: var(--text-dark);">📌 Resumen de la Sesión:</p>
+            <p style="margin: 10px 0 0 0; font-size: 0.9rem; color: var(--text-dim); text-align: justify;">
+                Comprendimos que cambiar el software core de un negocio es un proceso crítico que demanda planificación minuciosa. La selección de una estrategia de conversión adecuada (como el modelo paralelo o piloto) previene pérdidas económicas catastróficas por caídas del sistema.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

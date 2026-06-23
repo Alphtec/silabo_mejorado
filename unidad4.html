@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad IV | GSI UPLA</title>
+    <link rel="icon" type="image/x-icon" href="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=64">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #9d4edd;
+            --primary-soft: #e0aaff;
+            --bg-light: #f3f4f6;
+            --white: #ffffff;
+            --text-dark: #1e1b4b;
+            --text-dim: #64748b;
+            --glass-border: rgba(157, 78, 221, 0.2);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* --- NAVEGACIÓN CORREGIDA --- */
+        nav {
+            background: var(--glass-white);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(157, 78, 221, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            height: 70px; /* Altura fija para evitar que se deforme */
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            width: 100%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between; /* Logo a la izquierda, Links a la derecha */
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            min-width: fit-content;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-left: 20px; /* Espaciado equilibrado */
+            transition: 0.3s;
+            white-space: nowrap; /* Evita que el texto se rompa en dos líneas */
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        /* CABECERA */
+        .unidad-header {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(157, 78, 221, 0.4)),
+                url('https://portal.upla.edu.pe/wp-content/uploads/2023/11/upla-ingenieria-portada.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--primary-soft);
+            margin-bottom: 40px;
+        }
+
+        h1 { font-size: 2.8rem; font-weight: 800; margin: 0; }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px 40px 20px;
+        }
+
+        .capacidad-box {
+            background: var(--white);
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 50px;
+            font-style: italic;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 25px;
+            transition: all 0.4s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(157, 78, 221, 0.15);
+        }
+
+        .week-tag {
+            background: var(--primary);
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        img { width: 100%; height: 180px; object-fit: cover; border-radius: 16px; margin-bottom: 15px; }
+        h3 { margin: 10px 0; font-size: 1.4rem; }
+        p { color: var(--text-dim); font-size: 0.95rem; }
+    </style>
+</head>
+
+<body>
+<nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=128" alt="Logo UPLA" style="height: 45px;">
+                <div style="display: flex; flex-direction: column; margin-left: 12px; line-height: 1.1;">
+                    <span style="font-size: 0.95rem; font-weight: 800; color: var(--primary);">UPLA</span>
+                    <span style="font-size: 0.65rem; font-weight: 600; color: var(--text-dark); opacity: 0.7;">INGENIERÍA</span>
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="unidad1.html">Unidad I</a>
+                <a href="unidad2.html">Unidad II</a>
+                <a href="unidad3.html">Unidad III</a>
+                <a href="unidad4.html">Unidad IV</a>
+                <a href="feedback.html" style="color: var(--primary); font-weight: 800; border-left: 2px solid var(--primary-soft); padding-left: 15px;">Feedback</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="unidad-header">
+        <h1>Unidad IV: Desarrollo de Sistemas de Información en la Empresa</h1>
+    </section>
+
+    <div class="container">
+        <div class="capacidad-box">
+            <strong>Capacidad:</strong> Propone y ejecuta la creación de plataformas de información estructuradas para potenciar el entorno corporativo.
+        </div>
+
+        <div class="bento-grid">
+            <a href="semana13.html" class="card">
+                <span class="week-tag">Semana 13</span>
+                <img src="imagenes/semana13.jpg" alt="Sistemas de Información en los Negocios" onerror="this.src='https://placehold.co/400x250/9d4edd/ffffff?text=Semana+05'">
+                <h3>El Ciclo de Vida del Desarrollo de Sistemas</h3>
+                <p>Análisis metodológico minucioso de las fases e hitos fundamentales en el ciclo de desarrollo de software y construcción de arquitecturas de información sólidas.</p>
+            </a>
+        
+            <a href="semana14.html" class="card">
+                <span class="week-tag">Semana 14</span>
+                <img src="imagenes/semana14.jpg" alt="Estructura Informática Integral" onerror="this.src='https://placehold.co/400x250/9d4edd/ffffff?text=Semana+06'">
+                <h3>Implementación de Sistemas de Información</h3>
+                <p>Estrategias operacionales, control técnico de despliegues y mejores prácticas para la puesta en marcha exitosa de un sistema integrado dentro de la organización.</p>
+            </a>
+        
+            <a href="semana15.html" class="card">
+                <span class="week-tag">Semana 15</span>
+                <img src="imagenes/semana15.jpg" alt="Aplicaciones Empresariales y EAS" onerror="this.src='https://placehold.co/400x250/9d4edd/ffffff?text=Semana+07'">
+                <h3>Exposición de Proyecto Práctico Corporativo</h3>
+                <p>Sustentación integral y defensa metodológica del proyecto final enfocado en la arquitectura y despliegue de un sistema de información en una empresa real.</p>
+            </a>
+        
+            <a href="semana16.html" class="card">
+                <span class="week-tag">Semana 16</span>
+                <img src="imagenes/semana16.jpg" alt="Nube Híbrida y Examen Parcial" onerror="this.src='https://placehold.co/400x250/9d4edd/ffffff?text=Semana+08'">
+                <h3>Evaluación Final y Cierre de Curso</h3>
+                <p>Consolidado académico formativo final de las Unidades III y IV. Calificación sumativa, entrega de portafolio digital y cierre oficial del periodo académico 2026-I.</p>
+            </a>
+    </div>
+</body>
+
+</html>

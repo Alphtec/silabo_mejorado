@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 6 | GSI UPLA</title>
+    <link rel="icon" type="image/x-icon" href="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=64">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #9d4edd; --primary-soft: #e0aaff; --bg-light: #f3f4f6; --white: #ffffff; --text-dark: #1e1b4b; --text-dim: #64748b; --accent: #5a189a; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-light); color: var(--text-dark); padding: 40px 20px; margin: 0; line-height: 1.6; }
+        .container-btn { max-width: 900px; margin: 0 auto 20px auto; }
+        .back-button { display: inline-flex; align-items: center; gap: 10px; background: var(--white); border: 2px solid var(--primary-soft); color: var(--primary); padding: 10px 22px; border-radius: 12px; font-weight: 700; text-decoration: none; transition: 0.3s; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); }
+        .back-button:hover { background: var(--primary); color: var(--white); transform: translateX(-5px); }
+        .content { background: var(--white); padding: 50px; border-radius: 30px; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07); border-top: 8px solid var(--primary); max-width: 900px; margin: 0 auto; }
+        h1 { font-weight: 800; font-size: 2.4rem; margin-bottom: 5px; }
+        .subtitle { color: var(--primary); font-weight: 600; margin-bottom: 30px; display: block; text-transform: uppercase; letter-spacing: 1px; }
+        .syllabus-section { margin-bottom: 40px; padding: 20px; border-radius: 15px; background: #fdfcff; border-left: 4px solid var(--primary-soft); }
+        h2 { color: var(--accent); font-size: 1.5rem; border-bottom: 2px solid var(--bg-light); padding-bottom: 10px; margin-bottom: 20px; }
+        .img-container { background: #eee; border-radius: 20px; overflow: hidden; margin: 20px 0; border: 2px solid var(--primary-soft); }
+        .main-image { width: 100%; height: 300px; object-fit: cover; display: block; }
+        
+        /* Layout de Tres Columnas para los Planos EPS */
+        .planos-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 20px; }
+        .plano-card { background: #fff; border: 1px solid #e2e8f0; padding: 20px; border-radius: 12px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+        .plano-num { background: var(--primary-soft); color: var(--accent); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px auto; font-weight: 800; }
+        
+        .summary-box { background: #fdfcff; padding: 25px; border-radius: 20px; margin-top: 30px; border: 1px dashed var(--primary-soft); }
+    </style>
+</head>
+<body>
+    <div class="container-btn"><a href="unidad2.html" class="back-button">← Volver a la unidad II</a></div>
+    <div class="content">
+        <h1>Estructura Informática Integral</h1>
+        <span class="subtitle">Semana 06: Diseño e Infraestructura Lógica de los SIG</span>
+        <p>El diseño de un Sistema de Información Gerencial (SIG) requiere un mapeo completo de la infraestructura organizacional para asegurar la disponibilidad de los recursos.</p>
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=80" class="main-image" alt="Arquitectura y Estructura de Sistemas">
+        </div>
+        <section class="syllabus-section">
+            <h2>1. El Enfoque del Diseño de Estructura</h2>
+            <p>Los SIG no se construyen al azar; requieren una arquitectura lógica capaz de interconectar los datos operativos con las necesidades de la alta gerencia.</p>
+        </section>
+        <section class="syllabus-section">
+            <h2>2. Estructura de Planos de Sistemas (EPS)</h2>
+            <p>La metodología de diseño analiza la organización bajo el esquema fundamental de los <strong>Tres Planos</strong>:</p>
+            <div class="planos-container">
+                <div class="plano-card">
+                    <div class="plano-num">1</div>
+                    <h4>Plano Estratégico</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-dim);">Define los objetivos del negocio y el rumbo macro de la infraestructura tecnológica.</p>
+                </div>
+                <div class="plano-card">
+                    <div class="plano-num">2</div>
+                    <h4>Plano Logístico / Táctico</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-dim);">Administra el flujo, procesos e interconexión de datos entre áreas.</p>
+                </div>
+                <div class="plano-card">
+                    <div class="plano-num">3</div>
+                    <h4>Plano Técnico / Operativo</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-dim);">La capa física base: servidores, redes, bases de datos y hardware ejecutor.</p>
+                </div>
+            </div>
+        </section>
+        <div class="summary-box">
+            <p style="margin: 0; font-size: 0.95rem; font-weight: 700; color: var(--text-dark);">📌 Resumen de la Sesión:</p>
+            <p style="margin: 10px 0 0 0; font-size: 0.9rem; color: var(--text-dim); text-align: justify;">
+                Entendimos la vital importancia de mapear un SIG utilizando los tres planos informáticos. Un error común en gerencia es diseñar software pensando únicamente en la capa técnica, ignorando los objetivos del plano estratégico, lo que causa el fracaso de proyectos tecnológicos multimillonarios.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

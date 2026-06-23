@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 7 | GSI UPLA</title>
+    <link rel="icon" type="image/x-icon" href="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=64">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #9d4edd; --primary-soft: #e0aaff; --bg-light: #f3f4f6; --white: #ffffff; --text-dark: #1e1b4b; --text-dim: #64748b; --accent: #5a189a; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-light); color: var(--text-dark); padding: 40px 20px; margin: 0; line-height: 1.6; }
+        .container-btn { max-width: 900px; margin: 0 auto 20px auto; }
+        .back-button { display: inline-flex; align-items: center; gap: 10px; background: var(--white); border: 2px solid var(--primary-soft); color: var(--primary); padding: 10px 22px; border-radius: 12px; font-weight: 700; text-decoration: none; transition: 0.3s; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); }
+        .back-button:hover { background: var(--primary); color: var(--white); transform: translateX(-5px); }
+        .content { background: var(--white); padding: 50px; border-radius: 30px; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07); border-top: 8px solid var(--primary); max-width: 900px; margin: 0 auto; }
+        h1 { font-weight: 800; font-size: 2.4rem; margin-bottom: 5px; }
+        .subtitle { color: var(--primary); font-weight: 600; margin-bottom: 30px; display: block; text-transform: uppercase; letter-spacing: 1px; }
+        .syllabus-section { margin-bottom: 40px; padding: 20px; border-radius: 15px; background: #fdfcff; border-left: 4px solid var(--primary-soft); }
+        h2 { color: var(--accent); font-size: 1.5rem; border-bottom: 2px solid var(--bg-light); padding-bottom: 10px; margin-bottom: 20px; }
+        .img-container { background: #eee; border-radius: 20px; overflow: hidden; margin: 20px 0; border: 2px solid var(--primary-soft); }
+        .main-image { width: 100%; height: 300px; object-fit: cover; display: block; }
+        
+        /* Tabla Comparativa */
+        .eas-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.9rem; }
+        .eas-table th { background: var(--accent); color: var(--white); padding: 12px; text-align: left; }
+        .eas-table td { padding: 12px; border-bottom: 1px solid #e2e8f0; }
+        .eas-table tr:nth-child(even) { background-color: #f8fafc; }
+        
+        .summary-box { background: #fdfcff; padding: 25px; border-radius: 20px; margin-top: 30px; border: 1px dashed var(--primary-soft); }
+    </style>
+</head>
+<body>
+    <div class="container-btn"><a href="unidad2.html" class="back-button">← Volver a la unidad II</a></div>
+    <div class="content">
+        <h1>Aplicaciones Empresariales masivas</h1>
+        <span class="subtitle">Semana 07: Enterprise Application Software (EAS)</span>
+        <p>Las organizaciones modernas dependen de potentes plataformas modulares e integradoras para automatizar sus flujos de trabajo core.</p>
+        <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" class="main-image" alt="Enterprise Software y Plataformas Corporativas">
+        </div>
+        <section class="syllabus-section">
+            <h2>1. El Ecosistema Corporativo de Software</h2>
+            <p>Los sistemas aislados generan islas de información. El Enterprise Application Software (EAS) unifica la data operativa para lograr la excelencia en los procesos.</p>
+        </section>
+        <section class="syllabus-section">
+            <h2>2. Clasificación de las Grandes Plataformas</h2>
+            <p>Analizamos de forma comparativa las tres grandes arquitecturas modulares del mercado:</p>
+            <table class="eas-table">
+                <thead>
+                    <tr>
+                        <th>Plataforma</th>
+                        <th>Propósito Principal</th>
+                        <th>Impacto en el Negocio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <strong><td>ERP</td></strong>
+                        <td>Planificación de Recursos Empresariales</td>
+                        <td>Integra finanzas, recursos humanos, producción y logística en una base de datos centralizada.</td>
+                    </tr>
+                    <tr>
+                        <strong><td>CRM</td></strong>
+                        <td>Gestión de Relación con Clientes</td>
+                        <td>Automatiza ventas, marketing y soporte enfocado plenamente en la fidelización del cliente.</td>
+                    </tr>
+                    <tr>
+                        <strong><td>SCM</td></strong>
+                        <td>Gestión de la Cadena de Suministro</td>
+                        <td>Optimiza los flujos de materiales e información desde los proveedores hasta el consumidor final.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <div class="summary-box">
+            <p style="margin: 0; font-size: 0.95rem; font-weight: 700; color: var(--text-dark);">📌 Resumen de la Sesión:</p>
+            <p style="margin: 10px 0 0 0; font-size: 0.9rem; color: var(--text-dim); text-align: justify;">
+                Comprendimos cómo la integración horizontal mediante herramientas EAS destruye la ineficiencia empresarial. El rol del Gerente de Sistemas es seleccionar meticulosamente la arquitectura de software integradora (ERP/CRM) que otorgue una ventaja competitiva sostenible a la empresa.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

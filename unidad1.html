@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad I | GSI UPLA</title>
+    <link rel="icon" type="image/x-icon" href="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=64">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #9d4edd;
+            --primary-soft: #e0aaff;
+            --bg-light: #f3f4f6;
+            --white: #ffffff;
+            --text-dark: #1e1b4b;
+            --text-dim: #64748b;
+            --glass-border: rgba(157, 78, 221, 0.2);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* --- NAVEGACIÓN CORREGIDA --- */
+        nav {
+            background: var(--glass-white);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(157, 78, 221, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            height: 70px; /* Altura fija para evitar que se deforme */
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            width: 100%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between; /* Logo a la izquierda, Links a la derecha */
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            min-width: fit-content;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-left: 20px; /* Espaciado equilibrado */
+            transition: 0.3s;
+            white-space: nowrap; /* Evita que el texto se rompa en dos líneas */
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        /* CABECERA */
+        .unidad-header {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(157, 78, 221, 0.4)),
+                url('https://portal.upla.edu.pe/wp-content/uploads/2023/11/upla-ingenieria-portada.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--primary-soft);
+            margin-bottom: 40px;
+        }
+
+        h1 { font-size: 2.8rem; font-weight: 800; margin: 0; }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px 40px 20px;
+        }
+
+        .capacidad-box {
+            background: var(--white);
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 50px;
+            font-style: italic;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* GRID DE SEMANAS */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 20px;
+            transition: all 0.4s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(157, 78, 221, 0.15);
+        }
+
+        .week-tag {
+            background: var(--primary);
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            display: inline-block;
+            align-self: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 16px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 { margin: 5px 0; font-size: 1.2rem; color: var(--text-dark); }
+        .card p { color: var(--text-dim); font-size: 0.9rem; margin-bottom: 0; }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="https://www.google.com/s2/favicons?domain=upla.edu.pe&sz=128" alt="Logo UPLA" style="height: 45px;">
+                <div style="display: flex; flex-direction: column; margin-left: 12px; line-height: 1.1;">
+                    <span style="font-size: 0.95rem; font-weight: 800; color: var(--primary);">UPLA</span>
+                    <span style="font-size: 0.65rem; font-weight: 600; color: var(--text-dark); opacity: 0.7;">INGENIERÍA</span>
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="unidad1.html">Unidad I</a>
+                <a href="unidad2.html">Unidad II</a>
+                <a href="unidad3.html">Unidad III</a>
+                <a href="unidad4.html">Unidad IV</a>
+                <a href="feedback.html" style="color: var(--primary); font-weight: 800; border-left: 2px solid var(--primary-soft); padding-left: 15px;">Feedback</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="unidad-header">
+        <h1>Unidad I: Administración en la Nube</h1>
+    </section>
+
+    <div class="container">
+        <div class="capacidad-box">
+            <strong>Capacidad:</strong> Conoce la administración y la empresa en la nube e infraestructura de TI para aplicarla en la organización.
+        </div>
+
+        <div class="bento-grid">
+    <a href="semana1.html" class="card">
+        <span class="week-tag">Semana 01</span>
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80">
+        <h3>Sistemas de Información</h3>
+        <p>Estudio de la información en la empresa, tipos y componentes de los sistemas de información.</p>
+    </a>
+
+    <a href="semana2.html" class="card">
+        <span class="week-tag">Semana 02</span>
+        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=400&q=80">
+        <h3>Computación en la Nube</h3>
+        <p>Análisis de modelos de despliegue en la nube para la gestión organizacional.</p>
+    </a>
+
+    <a href="semana3.html" class="card">
+        <span class="week-tag">Semana 03</span>
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=400&q=80">
+        <h3>Administración Cloud</h3>
+        <p>Funciones y tecnologías clave para la administración eficiente en la nube.</p>
+    </a>
+
+    <a href="semana4.html" class="card">
+        <span class="week-tag">Semana 04</span>
+        <img src="https://images.unsplash.com/photo-1597733336794-12d05021d510?auto=format&fit=crop&w=400&q=80" alt="Data Center e Infraestructura">
+        <h3>Infraestructura de TI</h3>
+        <p>Componentes y tipos de infraestructura de Tecnologías de la Información.</p>
+    </a>
+</div>
+    </div>
+</body>
+
+</html>
